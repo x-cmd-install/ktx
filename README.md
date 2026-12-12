@@ -27,12 +27,24 @@ x install ktx
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **25** distros on [repology.org](https://repology.org/project/ktx). **3** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.45` | ⚠️ outdated |
+| Debian 13 | `1.45` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.45` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.42` | ⚠️ outdated |
+| Alpine edge | `4.3.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -43,4 +55,4 @@ Install metadata for ktx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:29:53Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:05:22Z._
